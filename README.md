@@ -11,7 +11,7 @@
   <a href="#install"><img src="https://img.shields.io/badge/Android-14%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 14+"></a>
 </p>
 
-Always-on Pixel fixes in one Xposed module
+<p align="center">Always-on Pixel fixes in one Xposed module</p>
 
 <details>
 <summary><img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/icons/photo_library.svg" width="20" alt=""> Screenshots</summary>
@@ -43,6 +43,7 @@ I test on Pixel phones. If a tweak fails on another ROM, please refer to [Report
 
 ### <img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/icons/phone_android.svg" width="20" alt=""> System UI
 
+- **Auto brightness button**: adds an auto brightness toggle beside the Quick Settings brightness slider, as on LineageOS.
 - **Warm Tiles**: raises the limit of 3 bound tiles in Quick Settings. Same hook as <img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/modules/qs-boundless-tiles.png" width="16" alt=""> [qs-boundless-tiles](https://github.com/hxreborn/qs-boundless-tiles).
 - **PillShot**: draws the app name on screenshots. Revived from eXtreames/PillShot.
 - **Mute screenshot sound**: skips the screenshot shutter sound.
