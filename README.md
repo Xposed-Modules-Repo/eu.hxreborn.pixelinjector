@@ -11,24 +11,21 @@
   <a href="#install"><img src="https://img.shields.io/badge/Android-14%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 14+"></a>
 </p>
 
-Pixel tweaks for Xposed, each behind its own switch. Switches apply live and updates hot reload.
-
-> [!NOTE]
-> I build and test it on Pixel phones. On other ROMs a tweak can miss its target. For LineageOS and other ROMs with public source, I fix the tweak from that source. A closed ROM like HyperOS, One UI or ColorOS has no source to read, so the fix needs that ROM's own SystemUI or `services.jar`.
+Always-on Pixel fixes in one Xposed module
 
 <details>
 <summary><img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/icons/photo_library.svg" width="20" alt=""> Screenshots</summary>
 
 <table>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/screenshots/dashboard.webp" width="240" alt="Dashboard"></td>
-    <td><img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/screenshots/settings.webp" width="240" alt="Settings"></td>
-    <td><img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/screenshots/reports.webp" width="240" alt="Your reports"></td>
+    <td><img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/eu.hxreborn.pixelinjector/main/assets/screenshots/dashboard.webp" width="240" alt="Dashboard"></td>
+    <td><img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/eu.hxreborn.pixelinjector/main/assets/screenshots/system-ui.webp" width="240" alt="System UI tweaks"></td>
+    <td><img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/eu.hxreborn.pixelinjector/main/assets/screenshots/settings.webp" width="240" alt="Settings"></td>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/screenshots/report.webp" width="240" alt="Report a bug"></td>
-    <td><img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/screenshots/log.webp" width="240" alt="Module log"></td>
-    <td><img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/screenshots/reload.webp" width="240" alt="Hot reload"></td>
+    <td><img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/eu.hxreborn.pixelinjector/main/assets/screenshots/about.webp" width="240" alt="About"></td>
+    <td><img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/eu.hxreborn.pixelinjector/main/assets/screenshots/report.webp" width="240" alt="Report a bug"></td>
+    <td><img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/eu.hxreborn.pixelinjector/main/assets/screenshots/reload.webp" width="240" alt="Hot reload"></td>
   </tr>
 </table>
 
@@ -39,6 +36,8 @@ Pixel tweaks for Xposed, each behind its own switch. Switches apply live and upd
 1. Get the APK from [Releases](https://github.com/hxreborn/PixelInjector/releases/latest) or the [Xposed Modules Repo](https://github.com/Xposed-Modules-Repo/eu.hxreborn.pixelinjector/releases).
 2. Enable it in your Xposed manager and scope the apps you want tweaked.
 3. Reboot once.
+
+I test on Pixel phones. If a tweak fails on another ROM, please refer to [Report a bug](#report-a-bug).
 
 ## Tweaks
 
@@ -105,24 +104,18 @@ Pixel tweaks for Xposed, each behind its own switch. Switches apply live and upd
 
 ## Report a bug
 
-In the app, Settings, Report a bug. Reports are end-to-end encrypted and you follow replies in Your reports. Or open a [GitHub issue](https://github.com/hxreborn/PixelInjector/issues/new/choose), or reach me at [hxreborn@duck.com](mailto:hxreborn@duck.com) or on [Telegram](https://t.me/hxreb0rn).
+Open **Report a bug** in **Settings**. Reporting is opt-in. Review what the app will send, then tap **Send** to confirm.
+
+For some System UI or framework failures on proprietary ROMs, the app includes the relevant code from SystemUI or `services.jar`. Your message, the redacted module log, hooked app versions and any ROM code are end-to-end encrypted. Read encrypted replies in **Your reports**.
+
+You can always [open an issue directly on GitHub](https://github.com/hxreborn/PixelInjector/issues/new/choose).
 
 <details>
-<summary>Full specs</summary>
+<summary>Report privacy</summary>
 
-| Part | Detail |
-| --- | --- |
-| Scheme | [HPKE](https://www.rfc-editor.org/rfc/rfc9180) RFC 9180 base mode |
-| Key exchange | DHKEM [X25519](https://www.rfc-editor.org/rfc/rfc7748) HKDF-SHA256 |
-| Cipher | [AES-256-GCM](https://csrc.nist.gov/pubs/sp/800/38/d/final) |
-| Encrypted | Message, module log, app versions, ROM code from phones that aren't Pixels |
-| Not encrypted | Phone model, build, framework. Bound to the ciphertext as [associated data](https://www.rfc-editor.org/rfc/rfc9180#section-5.2) |
-| Developer key | `3d76ec6a` |
-| Reply key | X25519 per report, wrapped by [Android Keystore](https://developer.android.com/privacy-and-security/keystore) |
-| Server | `reports.hxreborn.eu` holds no private key |
-| Redacted log data | Emails, phone numbers, IP and MAC addresses, Wi-Fi names, device and advertising IDs, storage paths, URL and header tokens ([Redactor](https://github.com/hxreborn/PixelInjector/blob/main/app/src/main/kotlin/eu/hxreborn/pixelinjector/support/Redactor.kt)) |
-| Retention | 90 days |
-| Update check | On by default in Settings. A plain request every 6 hours with no device data |
+- The app redacts contact info, network details, device IDs, storage paths and tokens from the module log. [Redaction rules](https://github.com/hxreborn/PixelInjector/blob/main/app/src/main/kotlin/eu/hxreborn/pixelinjector/support/Redactor.kt)
+- The report service can read device, build, framework and tweak details to group duplicate reports.
+- The server holds no report decryption key. It deletes reports and attachments after 90 days.
 
 </details>
 
