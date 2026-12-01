@@ -18,14 +18,14 @@
 
 <table>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/eu.hxreborn.pixelinjector/main/assets/screenshots/dashboard.webp" width="240" alt="Dashboard"></td>
-    <td><img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/eu.hxreborn.pixelinjector/main/assets/screenshots/system-ui.webp" width="240" alt="System UI tweaks"></td>
-    <td><img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/eu.hxreborn.pixelinjector/main/assets/screenshots/settings.webp" width="240" alt="Settings"></td>
+    <td><img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/screenshots/dashboard.webp" width="240" alt="Dashboard"></td>
+    <td><img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/screenshots/systemui.webp" width="240" alt="System UI tweaks"></td>
+    <td><img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/screenshots/settings.webp" width="240" alt="Settings"></td>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/eu.hxreborn.pixelinjector/main/assets/screenshots/about.webp" width="240" alt="About"></td>
-    <td><img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/eu.hxreborn.pixelinjector/main/assets/screenshots/report.webp" width="240" alt="Report a bug"></td>
-    <td><img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/eu.hxreborn.pixelinjector/main/assets/screenshots/reload.webp" width="240" alt="Hot reload"></td>
+    <td><img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/screenshots/report.webp" width="240" alt="Report a bug"></td>
+    <td><img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/screenshots/log.webp" width="240" alt="Module log"></td>
+    <td><img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/screenshots/reload.webp" width="240" alt="Hot reload"></td>
   </tr>
 </table>
 
