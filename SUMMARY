@@ -1,1 +1,3 @@
 A modular Xposed module of Pixel tweaks, each behind its own switch.
+
+模块化的 Xposed 模块，提供多项 Pixel 调整功能，每项均可单独开关。
