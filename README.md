@@ -55,7 +55,8 @@ I test on Pixel phones. If a tweak fails on another ROM, please refer to [Report
 - **Always expand notifications**: opens notifications expanded.
 - **Pin ongoing notifications**: stops swiping away ongoing notifications like media and VPN.
 - **Charging details**: adds watts, volts, amps and temperature to the lock screen charging text.
-- **Now playing chip**: shows the playing track in a status bar chip that scrolls long titles, with your own font and colors.
+- **Now playing chip**: shows the playing track in a status bar chip that scrolls long titles, with your own font and colors. Tap it to open the player.
+- **Screen time chip**: shows today's screen time in the status bar. Set a daily limit to see how far above or below an even pace you are. Tap it for details.
 - **Download chip**: shows download progress in a status bar chip. Ported from [Iconify](https://github.com/Mahmud0808/Iconify)'s ongoing action chip.
 - **Fingerprint icon**: replaces the lock screen fingerprint icon with a custom ROM icon or your own image.
 - **Hide shortcut circles**: removes the circle behind the lock screen shortcuts while they're off.
@@ -67,6 +68,7 @@ I test on Pixel phones. If a tweak fails on another ROM, please refer to [Report
 
 - **Force NEW_TASK**: adds NEW_TASK to activity starts that match your rules.
 - **Clipboard in background**: allows selected apps to read the clipboard in the background.
+- **Hide VPN**: reports the VPN as a regular network to selected apps.
 - **Screen off animation**: replaces the screen-off fade with a CRT animation. Frame math from the [YRRPs Lineage CRT](https://github.com/YRRPs/android_frameworks_base/pull/5).
 
 ### <img src="https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/icons/home.svg" width="20" alt=""> Launcher
